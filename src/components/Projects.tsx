@@ -29,7 +29,7 @@ export default function Projects() {
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
           variants={{ visible: { transition: { staggerChildren: 0.2 } } }}
-          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+          className="flex flex-col items-center gap-8 max-w-2xl mx-auto"
         >
           {projects.map((project) => (
             <motion.div
@@ -38,7 +38,7 @@ export default function Projects() {
                 hidden: { opacity: 0, y: 40 },
                 visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
               }}
-              className="group rounded-xl overflow-hidden border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition-colors"
+              className="group w-full rounded-xl overflow-hidden border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition-colors"
             >
               <div className="overflow-hidden">
                 <img
