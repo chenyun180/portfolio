@@ -10,9 +10,11 @@ export default function Hero() {
           transition={{ duration: 0.6 }}
           className="mx-auto mb-8 w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 to-cyan-400 p-[3px]"
         >
-          <div className="w-full h-full rounded-full bg-[#0a0a0a] flex items-center justify-center text-4xl">
-            👤
-          </div>
+          <img
+            src="https://api.dicebear.com/7.x/avataaars/svg?seed=Cloud"
+            alt="Cloud's Avatar"
+            className="w-full h-full rounded-full object-cover"
+          />
         </motion.div>
 
         <motion.h1
@@ -23,7 +25,7 @@ export default function Hero() {
         >
           Hi, I'm{" "}
           <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">
-            Your Name
+            Cloud
           </span>
         </motion.h1>
 
